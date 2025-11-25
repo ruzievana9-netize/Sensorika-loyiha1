@@ -1,0 +1,662 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+}
+#logo{
+    margin-left: 30px;
+    width: 300px;
+}
+input{
+    width: 400px;
+    height: 45px;
+    border-radius: 7px;
+    background-color: rgb(249, 249, 250);
+    border: none;
+}
+a{
+    margin-left: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+#uqi, #lich{
+    text-decoration: none;
+}
+#uqi{
+    color: #28a6f3;
+}
+#lich{
+    color: #e74c3c;
+}
+
+.content{
+    display: flex;
+    width: 100%;
+}
+.tepa{
+    display: flex;
+}
+#top{
+    display: inline;
+    font-size: 60px;
+    font-weight: 100;
+}
+#tuliq{
+    width: 120px;
+    background-color: #28a6f3;
+    border: none;
+    height: 35px;
+    margin-left: 700px;
+    margin-top: 25px;
+}
+
+            /* CARDLAR */
+
+.cardlar{
+    border: 1px ;
+    width: 220px;
+    height: 300px;
+    margin-top: 120px;
+    margin-left: -1300px;
+    border-radius: 7px;
+    box-shadow: -0 1px 10px rgb(147, 147, 148);
+}
+.card1{
+     border: 1px  ;
+    width: 220px;
+    height: 140px;
+    background-color:rgb(221, 221, 247) ;
+    border-top-left-radius: 7px;
+  border-top-right-radius: 7px;
+}
+img{
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+#bir{
+    margin-left: 40px; 
+    padding-top: 35px;
+}
+#bir1{
+    margin-left: 10px; 
+}
+#star{
+    margin-left: 50px;
+}
+     /* card2 */
+     .cardlar2{
+    border: 1px  ;
+    width: 220px;
+    height: 300px;
+    margin-top: 120px;
+    margin-left: 35px;
+    border-radius: 7px;
+    box-shadow: -0 1px 10px rgb(147, 147, 148);
+}
+.card2{
+     border: 1px  ;
+    width: 220px;
+    height: 140px;
+    background-color:rgb(199, 211, 195) ;
+    border-top-left-radius: 7px;
+  border-top-right-radius: 7px;
+}
+img{
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+#ikki{
+    margin-left: 40px; 
+    padding-top: 35px;
+}
+#ikki1{
+    margin-left: 10px; 
+}
+#star2{
+    margin-left: 50px;
+}
+/* card3 */
+.cardlar3 {
+    border: 1px ;
+    width: 220px;
+    height: 300px;
+    margin-top: 120px;
+    margin-left: 35px;
+    border-radius: 7px;
+    box-shadow: -0 1px 10px rgb(147, 147, 148);
+}
+
+.card3 {
+    border: 1px;
+    width: 220px;
+    height: 140px;
+    background-color: rgb(37, 142, 228);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+img {
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+
+#uch {
+    margin-left: 40px;
+    padding-top: 35px;
+}
+
+#uch1 {
+    margin-left: 10px;
+}
+
+#star3 {
+    margin-left: 50px;
+}
+/* card4 */
+.cardlar4 {
+    border: 1px ;
+    width: 220px;
+    height: 300px;
+    margin-top: 120px;
+    margin-left: 35px;
+    border-radius: 7px;
+    box-shadow: -0 1px 10px rgb(147, 147, 148);
+}
+
+.card4 {
+    border: 1px;
+    width: 220px;
+    height: 140px;
+    background-color: rgb(199, 211, 195);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+img {
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+
+#tort{
+    margin-left: 40px;
+    padding-top: 35px;
+}
+
+#tort1{
+    margin-right: -10px;
+}
+#star4 {
+    margin-left: 50px;
+}
+
+/* card5 */
+.cardlar5 {
+    border: 1px ;
+    width: 220px;
+    height: 300px;
+    margin-top: 120px;
+    margin-left: 35px;
+    border-radius: 7px;
+    box-shadow: -0 1px 10px rgb(147, 147, 148);
+}
+
+.card5 {
+    border: 1px;
+    width: 220px;
+    height: 140px;
+    background-color: rgb(233, 232, 222);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+img {
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+
+#besh {
+    margin-left: 40px;
+    padding-top: 35px;
+}
+
+#besh1 {
+    margin-left: 10px;
+}
+
+#star5 {
+    margin-left: 50px;
+}
+
+/* card6 */
+.cardlar6 {
+    border: 1px ;
+    width: 220px;
+    height: 300px;
+    margin-top: 440px;
+    border-radius: 7px;
+    margin-left: -1240px;
+    box-shadow: -0 1px 10px rgb(147, 147, 148);
+
+}
+
+.card6 {
+    border: 1px;
+    width: 220px;
+    height: 140px;
+    background-color: rgb(41, 41, 44);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+img {
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+
+#olti {
+    margin-left: 40px;
+    padding-top: 35px;
+}
+
+#olti1 {
+    margin-left: 10px;
+}
+
+#star6 {
+    margin-left: 50px;
+}
+/* card7 */
+.cardlar7 {
+    border: 1px ;
+    width: 220px;
+    height: 300px;
+    margin-top: 440px;
+    border-radius: 7px;
+    margin-left: 35px;
+    box-shadow: -0 1px 10px rgb(147, 147, 148);
+
+}
+
+.card7 {
+    border: 1px;
+    width: 220px;
+    height: 140px;
+    background-color: rgba(138, 138, 145, 0.295);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+img {
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+
+#yetti {
+    margin-left: 40px;
+    padding-top: 35px;
+}
+
+#yetti1 {
+    margin-left: 10px;
+}
+
+#star7 {
+    margin-left: 50px;
+}
+
+/* card8 */
+.cardlar8 {
+    border: 1px ;
+    width: 220px;
+    height: 300px;
+    margin-top: 440px;
+    border-radius: 7px;
+    margin-left: 35px;
+     box-shadow: -0 1px 10px rgb(147, 147, 148);
+
+}
+
+.card8 {
+    border: 1px;
+    width: 220px;
+    height: 140px;
+    background-color: rgb(96, 97, 85);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+img {
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+
+#sakkiz{
+    margin-left: 40px;
+    padding-top: 35px;
+}
+
+#sakkiz1 {
+    margin-left: 10px;
+}
+
+#star8 {
+    margin-left: 50px;
+}
+/* card9 */
+.cardlar9 {
+    border: 1px ;
+    width: 220px;
+    height: 300px;
+    margin-top: 440px;
+    border-radius: 7px;
+    margin-left: 35px;
+     box-shadow: -0 1px 10px rgb(147, 147, 148);
+
+}
+
+.card9 {
+    border: 1px;
+    width: 220px;
+    height: 140px;
+    background-color: rgb(219, 205, 175);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+img {
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+
+#toqqiz{
+    margin-left: 40px;
+    padding-top: 35px;
+}
+
+#toqqiz1 {
+    margin-left: 10px;
+}
+
+#star9 {
+    margin-left: 50px;
+}
+/* card10 */
+.cardlar10 {
+    border: 1px ;
+    width: 220px;
+    height: 300px;
+    margin-top: 440px;
+    border-radius: 7px;
+    margin-left: 35px;
+     box-shadow: -0 1px 10px rgb(147, 147, 148);
+
+}
+
+.card10 {
+    border: 1px;
+    width: 220px;
+    height: 140px;
+    background-color: rgb(61,98,176);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+img {
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+
+#on{
+    margin-left: 40px;
+    padding-top: 35px;
+}
+
+#on1 {
+    margin-left: 10px;
+}
+
+#star10 {
+    margin-left: 50px;
+}
+/* card11 */
+.cardlar11 {
+    border: 1px ;
+    width: 220px;
+    height: 300px;
+    margin-top: 760px;
+    border-radius: 7px;
+    margin-left: -1240px;
+     box-shadow: -0 1px 10px rgb(147, 147, 148);
+
+}
+
+.card11 {
+    border: 1px;
+    width: 220px;
+    height: 140px;
+    background-color: rgb(211,207,196);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+img {
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+
+#onbir{
+    margin-left: 40px;
+    padding-top: 35px;
+}
+
+#onbir1 {
+    margin-left: 10px;
+}
+
+#star11 {
+    margin-left: 50px;
+}
+/* card12 */
+.cardlar12 {
+    border: 1px ;
+    width: 220px;
+    height: 300px;
+    border-radius: 7px;
+    margin-top: 760px;
+    margin-left: 35px;
+    box-shadow: -0 1px 10px rgb(147, 147, 148);
+
+}
+
+.card12 {
+    border: 1px;
+    width: 220px;
+    height: 140px;
+    background-color: rgb(252,252,252);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+img {
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+
+#onikki{
+    margin-left: 40px;
+    padding-top: 35px;
+}
+
+#onikki1 {
+    margin-left: 10px;
+}
+
+#star12 {
+    margin-left: 50px;
+}
+/* card13 */
+.cardlar13 {
+    border: 1px ;
+    width: 220px;
+    height: 300px;
+    border-radius: 7px;
+    margin-top: 760px;
+    margin-left: 35px;
+    box-shadow: -0 1px 10px rgb(147, 147, 148);
+
+}
+
+.card13 {
+    border: 1px;
+    width: 220px;
+    height: 140px;
+    background-color: rgb(40,39,44);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+img {
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+
+#onuch{
+    margin-left: 40px;
+    padding-top: 35px;
+}
+
+#onuch1 {
+    margin-left: 10px;
+}
+
+#star13 {
+    margin-left: 50px;
+}/* card14 */
+.cardlar14 {
+    border: 1px ;
+    width: 220px;
+    height: 300px;
+    border-radius: 7px;
+    margin-top: 760px;
+    margin-left: 35px;
+    box-shadow: -0 1px 10px rgb(147, 147, 148);
+
+}
+
+.card14 {
+    border: 1px;
+    width: 220px;
+    height: 140px;
+    background-color: rgb(164,157,149);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+img {
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+
+#ontort{
+    margin-left: 40px;
+    padding-top: 35px;
+}
+
+#ontort1 {
+    margin-left: 10px;
+}
+
+#star14 {
+    margin-left: 50px;
+}
+/* card15 */
+.cardlar15 {
+    border: 1px ;
+    width: 220px;
+    height: 300px;
+    border-radius: 7px;
+    margin-top: 760px;
+    margin-left: 35px;
+    box-shadow: -0 1px 10px rgb(147, 147, 148);
+
+}
+
+.card15 {
+    border: 1px;
+    width: 220px;
+    height: 140px;
+    background-color: rgb(241,242,237);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+img {
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 55px;
+}
+
+#onbesh{
+    margin-left: 40px;
+    padding-top: 35px;
+}
+
+#onbesh1 {
+    margin-left: 10px;
+}
+
+#star15 {
+    margin-left: 50px;
+}
+
+
+
+
+
